@@ -1,0 +1,188 @@
+% ------------------------------------------------------------
+%  Term paper template (format matched to Sample_Term_Paper.pdf)
+%  12pt, Times New Roman, single-spaced, 1-inch margins
+%  Compile with: pdflatex -> biber -> pdflatex -> pdflatex
+%  (Overleaf does this automatically.)
+% ------------------------------------------------------------
+\documentclass[12pt,titlepage]{article}
+
+% --- Page layout -------------------------------------------
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{setspace}
+\singlespacing
+
+% --- Fonts: Times (text + math) ----------------------------
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+
+% --- Figures -----------------------------------------------
+\usepackage{graphicx}
+\usepackage{multicol}
+\usepackage{float}
+
+% --- Bibliography (numeric, as in the sample) -------------
+\usepackage[backend=biber,style=numeric,sorting=nyt]{biblatex}
+\addbibresource{references.bib}
+\appto{\bibsetup}{\interlinepenalty=10000\relax}
+
+% --- Links (blue citations/refs/URLs, as in the sample) ----
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+% --- Title page --------------------------------------------
+\title{Quantum Entanglement}
+\author{Ian Silber}
+\date{December 2026}
+
+\begin{document}
+
+\maketitle   % separate title page, unnumbered
+
+\section{History}
+
+\subsection{EPR}
+'Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?'. 
+This is the question posed by Einstein, Podolsky, and Rosen in their famous 1935 paper by the same title~\cite{einstein1935}. The paper, often referred
+to as the EPR paper (Einstein, Podolsky, Rosen), challenged the orthodox view of Quantum-Mechanics, known as the Copenhagen interpretation, 
+claiming it to be incompatible with the fundamental concept of local realism. The paper opens with a few axioms upon which the 
+authors build a proof that quantum mechanics cannot be a complete theory. First, a complete theory must contain a theoretical component corresponding 
+to each element of reality. However, in quantum mechanics certain physical quantities described by 'non-commuting operators' cannot be simultaneously known. 
+Examples of such pairs include position and momentum, and energy and time. Such pairs are related through Heisenberg's uncertainty principle.
+Therefore, 'the knowledge of one precludes the knowledge of the other'~\cite{einstein1935}. Upon this premise, the authors construct the following disjunctive syllogism:
+
+\begin{quote}
+Then either (1) the description of reality given by the wave function in quantum mechanics is not complete or (2) these two quantities cannot have simultaneous reality.
+\end{quote}
+
+Put more plainly, if quantum mechanics is a complete theory, then position and momentum, cannot actually exist simultaneously. 
+If they did, then quantum mechanics would be incomplete, because it would be lacking theoretical components corresponding to reality. Now the authors are ready to 
+construct their paradox. They set up a rather simple thought experiment in which two particles are allowed to interact for a set period of time, becoming entangled, before being 
+sent off to our good friends Bob and Alice. For simplicity's sake, I will lean on Bohm's formulation~\cite{bohm1951} of the thought experiment, it is easier to understand, and it is 
+the form which will later be used in experiment. In Bohm's version of the thought experiment, a pair of spin one-half particles is created in an entangled singlet state, 
+Alice receives her particle and chooses to measure the spin along the z-axis obtaining the result $1/2$. 
+A characteristic of spin one-half particles created in an entangled singlet state, is that their spins are always perfectly anti-correlated.
+Therefore, if Alice measures S$_z$, the spin along the z-axis, to be +$1/2$,  then it follows that Bob's particle necessarily must have a S$_z$ equal to -$1/2$. 
+Now suppose that Bob chooses to measure his particle along the x-axis, in doing so, he would obtain information about a 2nd physical quantity, 
+spin$_x$ which is described by the S$_x$ operator. Finally, we arrive at the paradox, S$_x$ and S$_z$ are
+non-commuting operators. As previously stated, if quantum mechanics is complete, values associated with non-commuting operators
+cannot simultaneously be real (Heisenberg uncertainty principle). However, by having Alice measure her 
+particle at a distance such that any causal effect could not reach Bob before he measures his, we have shown that both particles have simultaneously real physical values
+for exactly such a set of non-commuting operators. Returning to our original premise, if not (1), then (2) must be true, but we just proved (2) is in fact false.
+Therefore, we must conclude that (1) is in fact true, quantum mechanics is not a complete theory. So where is the hole in their logic if quantum mechanics really 
+is a complete description of physical reality, where is the logical misstep? There is no such mistake, 
+only an extremely reasonable, yet flawed, assumption foundational to the argument. To understand why, we turn
+to John Stewart Bell's famous theorem. 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/entangled-particles.png}
+    \caption{A schematic of an EPR experiment. Pairs of entangled particles are prepared in a
+singlet spin state and sent in opposite directions from a source S. (In the figure the entangled
+pairs are shown to be connected with dashed red curves.) The spin direction of each particle is,
+in this initial state, totally undetermined. At some distance from the source, one particle from
+each pair passes a measuring device operated by A, or Alice (shown by the green window), that
+measures the spin component in the z-direction (blue arrows). After passing the measuring
+apparatus, the particle appears with quantized spin in the z-direction, with either spin up, as
+shown in the figure, or with spin down. Due to the strict anti-correlation between the spin
+orientation of the particles in the pairs, at the same time as Alice’s particle appears with spin up
+in the z-direction, then B or Bob’s particle will appear with spin down in the z-direction. In this
+way, the measurement performed by Alice effectively acts as a measurement of the other
+particle (indicated by the dashed green window) even if no measuring device acts on this
+particle. The EPR paradox appears if Bob instead choses to measure in the x-direction (red
+arrows). It then looks like there are sharp values for the spin in perpendicular directions, in
+clear contradiction to quantum mechanics.~\cite{nobel2022background}}
+    \label{fig:epr-example}
+\end{figure}
+
+\subsection{Bell's Theorem}
+In his 1964 paper 'On The Einstein Podolsky Rosen Paradox'~\cite{bell1964}, J. S. Bell puts forth a lengthy algebraic proof that no theory based on 
+local hidden variables can reproduce all the results of quantum mechanics. Local meaning causality limited by the speed of light, and hidden variables being information that exists within the system 
+independent of any observation. I will not attempt to reproduce this proof, but its result, Eq (22) in Bell's paper~\cite{bell1964}, is important to understand.
+
+\begin{equation}
+    4(\epsilon + \delta) \geq |\vec{a} \cdot \vec{c} - \vec{a} \cdot \vec{b}|  + \vec{b} \cdot \vec{c} - 1
+    \label{eq:bell-inequality}
+\end{equation}
+
+This is the famous 'Bell inequality'. We imagine Alice operating a fixed measurement axis along unit vector $\vec{a}$, and Bob presented with a choice between measuring
+along unit vectors $\vec{b}$ or $\vec{c}$. These vectors are aligned such that $\vec{a} \cdot \vec{c} = 0$, and 
+$\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = 1/\sqrt{2}$. In other words, $\vec{a}$ is orthogonal to $\vec{c}$ and both $\vec{a}$ and $\vec{c}$ are at a
+45-degree angle to $\vec{b}$. With these values in mind, if we evaluate our above equation we obtain:
+
+\begin{equation}
+    (\epsilon + \delta) \geq \frac{\sqrt{2} - 1}{4}
+    \label{eq:bell-inequality-evald}
+\end{equation}
+
+Where $\epsilon$ is a previously derived quantity that stands for the error between a quantum mechanical model, and any proposed model based on local hidden variables, 
+and $\delta$ is a small finite value created through an averaging process to account for imperfect detectors 
+that can be made as small as we like without effecting the validity of the relation. Therefore,
+$\epsilon$ cannot be made arbitrarily small, and there will always be a way to orient the detectors such that they produce a difference in the correlation between 
+measurements in a quantum mechanical model and a model based upon local hidden variables. I will let Bell further explain the significance of his inequality:
+
+\begin{quote}
+    In a theory in which parameters are added to quantum mechanics to determine the results of individual measurements, without changing the 
+    statistical predictions, there must be a mechanism whereby the setting of one measuring device can influence the reading of another instrument,
+    however remote. Moreover, the signal involved must propagate instantaneously, so that such a theory could not be Lorentz invariant.
+\end{quote}
+
+
+So, here we find the flaw in the EPR argument: the assumption of locality. 
+EPR assumes that events can't have a causal impact upon each other instantaneously at great distances. This is, after all, the foundational principle of 
+Einstein's own theory of special relativity. In the case of the wave function collapse however, this is simply not correct.
+
+\section{Experimentation}
+Now that the necessary theoretical foundation has been laid, we can move from thought experiment into real experimental verification.
+\subsection{John F. Clauser}
+
+In 1969, John Clauser and colleagues Michael Horne, Abner Shimony, and Richard Holt, often referred to collectively as CHSH,
+published a paper containing an experiment they believed could provide experimental verification of 
+Bell's Theorem ~\cite{clauser1969}. In their experiment, Alice is allowed to measure along the axes $a_1$, $a_2$, and Bob along $b_1$, $b_2$
+Refer to a figure like this: Figure~\ref{fig:freedman-diagram}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/clauser-experiment.png}
+    \caption{Schematic diagram of the apparatus and associated electronics used by Freedman and Clauser~\cite{freedman1972}}
+    \label{fig:freedman-diagram}
+\end{figure}
+
+\subsection{Alain Aspect}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/aspect-schematic.png}
+    \caption{Schematic of the experiment proposed by Aspect in 1976 ~\cite{aspect1976} and performed with collaborators in 1982 ~\cite{aspect1982b}}
+    \label{fig:aspect-schematic}
+\end{figure}
+
+Body text goes here.
+
+\section{Relevance}
+I do not think the significance of these discoveries could possibly be overstated. They present us with a few options in which to view our universe, none of which
+preserve sanity:
+(1) Things are not real (Copenhagen interpretation of Quantum Mechanics).
+(2) the universe is "superdetermined", i.e. every measurement chosen by the experimenter was actually predetermined (Superdeterminism)
+(3) We exist in one branch out of an uncountable many belonging to multiverse (many-worlds)
+
+\newpage
+
+\section{References}
+\begin{multicols}{2}
+    \printbibliography[heading=none]
+\end{multicols}
+
+\end{document}
+
+% \begin{figure}[h]
+%     \centering
+%     \begin{minipage}{0.48\textwidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{example-image-a}
+%     \end{minipage}\hfill
+%     \begin{minipage}{0.48\textwidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{example-image-b}
+%     \end{minipage}
+%     \caption{Figure caption \cite{example}}
+%     \label{fig:example}
+% \end{figure}

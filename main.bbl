@@ -1,0 +1,310 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{aspect1976}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=8c9fa133a0a3a13c45c38760904ddaf9}{%
+           family={Aspect},
+           familyi={A\bibinitperiod},
+           given={Alain},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{8c9fa133a0a3a13c45c38760904ddaf9}
+      \strng{fullhash}{8c9fa133a0a3a13c45c38760904ddaf9}
+      \strng{fullhashraw}{8c9fa133a0a3a13c45c38760904ddaf9}
+      \strng{bibnamehash}{8c9fa133a0a3a13c45c38760904ddaf9}
+      \strng{authorbibnamehash}{8c9fa133a0a3a13c45c38760904ddaf9}
+      \strng{authornamehash}{8c9fa133a0a3a13c45c38760904ddaf9}
+      \strng{authorfullhash}{8c9fa133a0a3a13c45c38760904ddaf9}
+      \strng{authorfullhashraw}{8c9fa133a0a3a13c45c38760904ddaf9}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review D}
+      \field{number}{8}
+      \field{title}{Proposed Experiment to Test the Nonseparability of Quantum Mechanics}
+      \field{volume}{14}
+      \field{year}{1976}
+      \field{pages}{1944\bibrangedash 1951}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1103/PhysRevD.14.1944
+      \endverb
+    \endentry
+    \entry{aspect1982b}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=8c9fa133a0a3a13c45c38760904ddaf9}{%
+           family={Aspect},
+           familyi={A\bibinitperiod},
+           given={Alain},
+           giveni={A\bibinitperiod}}}%
+        {{hash=b9225759166c7a0a7cf7d85d74a2231d}{%
+           family={Dalibard},
+           familyi={D\bibinitperiod},
+           given={Jean},
+           giveni={J\bibinitperiod}}}%
+        {{hash=7044473b65ee3e657a773c61598216ed}{%
+           family={Roger},
+           familyi={R\bibinitperiod},
+           given={Gérard},
+           giveni={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{f8457c2afeee3d4d010fb4e6a26a724a}
+      \strng{fullhash}{f8457c2afeee3d4d010fb4e6a26a724a}
+      \strng{fullhashraw}{f8457c2afeee3d4d010fb4e6a26a724a}
+      \strng{bibnamehash}{f8457c2afeee3d4d010fb4e6a26a724a}
+      \strng{authorbibnamehash}{f8457c2afeee3d4d010fb4e6a26a724a}
+      \strng{authornamehash}{f8457c2afeee3d4d010fb4e6a26a724a}
+      \strng{authorfullhash}{f8457c2afeee3d4d010fb4e6a26a724a}
+      \strng{authorfullhashraw}{f8457c2afeee3d4d010fb4e6a26a724a}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review Letters}
+      \field{number}{25}
+      \field{title}{Experimental Test of {Bell}'s Inequalities Using Time-Varying Analyzers}
+      \field{volume}{49}
+      \field{year}{1982}
+      \field{pages}{1804\bibrangedash 1807}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1103/PhysRevLett.49.1804
+      \endverb
+    \endentry
+    \entry{bell1964}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=b325c069ba584d7afe84b2cffd384202}{%
+           family={Bell},
+           familyi={B\bibinitperiod},
+           given={J.\bibnamedelimi S.},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{b325c069ba584d7afe84b2cffd384202}
+      \strng{fullhash}{b325c069ba584d7afe84b2cffd384202}
+      \strng{fullhashraw}{b325c069ba584d7afe84b2cffd384202}
+      \strng{bibnamehash}{b325c069ba584d7afe84b2cffd384202}
+      \strng{authorbibnamehash}{b325c069ba584d7afe84b2cffd384202}
+      \strng{authornamehash}{b325c069ba584d7afe84b2cffd384202}
+      \strng{authorfullhash}{b325c069ba584d7afe84b2cffd384202}
+      \strng{authorfullhashraw}{b325c069ba584d7afe84b2cffd384202}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physics Physique Fizika}
+      \field{number}{3}
+      \field{title}{On the {Einstein} {Podolsky} {Rosen} Paradox}
+      \field{volume}{1}
+      \field{year}{1964}
+      \field{pages}{195\bibrangedash 200}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1103/PhysicsPhysiqueFizika.1.195
+      \endverb
+    \endentry
+    \entry{bohm1951}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=f9ef65b246ff9ae37555f758f986fe69}{%
+           family={Bohm},
+           familyi={B\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Englewood Cliffs, NJ}%
+      }
+      \list{publisher}{1}{%
+        {Prentice-Hall}%
+      }
+      \strng{namehash}{f9ef65b246ff9ae37555f758f986fe69}
+      \strng{fullhash}{f9ef65b246ff9ae37555f758f986fe69}
+      \strng{fullhashraw}{f9ef65b246ff9ae37555f758f986fe69}
+      \strng{bibnamehash}{f9ef65b246ff9ae37555f758f986fe69}
+      \strng{authorbibnamehash}{f9ef65b246ff9ae37555f758f986fe69}
+      \strng{authornamehash}{f9ef65b246ff9ae37555f758f986fe69}
+      \strng{authorfullhash}{f9ef65b246ff9ae37555f758f986fe69}
+      \strng{authorfullhashraw}{f9ef65b246ff9ae37555f758f986fe69}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Quantum Theory}
+      \field{year}{1951}
+    \endentry
+    \entry{clauser1969}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=362395d3270883cd4f3570714653e154}{%
+           family={Clauser},
+           familyi={C\bibinitperiod},
+           given={John\bibnamedelima F.},
+           giveni={J\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=20dfaecae0b6e07694031e773dc00794}{%
+           family={Horne},
+           familyi={H\bibinitperiod},
+           given={Michael\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=5c4fd084ae2e5fc521e035996f280d20}{%
+           family={Shimony},
+           familyi={S\bibinitperiod},
+           given={Abner},
+           giveni={A\bibinitperiod}}}%
+        {{hash=574c952ed5086637156f707ee4233b94}{%
+           family={Holt},
+           familyi={H\bibinitperiod},
+           given={Richard\bibnamedelima A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{4561bf63c2f49550872b468438c9375a}
+      \strng{fullhash}{b8702bafa524bdcd145f2a7bf4246770}
+      \strng{fullhashraw}{b8702bafa524bdcd145f2a7bf4246770}
+      \strng{bibnamehash}{4561bf63c2f49550872b468438c9375a}
+      \strng{authorbibnamehash}{4561bf63c2f49550872b468438c9375a}
+      \strng{authornamehash}{4561bf63c2f49550872b468438c9375a}
+      \strng{authorfullhash}{b8702bafa524bdcd145f2a7bf4246770}
+      \strng{authorfullhashraw}{b8702bafa524bdcd145f2a7bf4246770}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review Letters}
+      \field{number}{15}
+      \field{title}{Proposed Experiment to Test Local Hidden-Variable Theories}
+      \field{volume}{23}
+      \field{year}{1969}
+      \field{pages}{880\bibrangedash 884}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1103/PhysRevLett.23.880
+      \endverb
+    \endentry
+    \entry{einstein1935}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=29a34a00e610eaed35baff40f473278f}{%
+           family={Einstein},
+           familyi={E\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=d59186c1b85b3f8d68d260a37ffb83da}{%
+           family={Podolsky},
+           familyi={P\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod}}}%
+        {{hash=70e8d4071d8f81779da7f6d13af0e080}{%
+           family={Rosen},
+           familyi={R\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{0d4a6a8d249279c2e8e4d3b157d92276}
+      \strng{fullhash}{0d4a6a8d249279c2e8e4d3b157d92276}
+      \strng{fullhashraw}{0d4a6a8d249279c2e8e4d3b157d92276}
+      \strng{bibnamehash}{0d4a6a8d249279c2e8e4d3b157d92276}
+      \strng{authorbibnamehash}{0d4a6a8d249279c2e8e4d3b157d92276}
+      \strng{authornamehash}{0d4a6a8d249279c2e8e4d3b157d92276}
+      \strng{authorfullhash}{0d4a6a8d249279c2e8e4d3b157d92276}
+      \strng{authorfullhashraw}{0d4a6a8d249279c2e8e4d3b157d92276}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review}
+      \field{number}{10}
+      \field{title}{Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?}
+      \field{volume}{47}
+      \field{year}{1935}
+      \field{pages}{777\bibrangedash 780}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1103/PhysRev.47.777
+      \endverb
+    \endentry
+    \entry{freedman1972}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=30b6e93ef2f1a965b6441998747d78e0}{%
+           family={Freedman},
+           familyi={F\bibinitperiod},
+           given={Stuart\bibnamedelima J.},
+           giveni={S\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=362395d3270883cd4f3570714653e154}{%
+           family={Clauser},
+           familyi={C\bibinitperiod},
+           given={John\bibnamedelima F.},
+           giveni={J\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+      }
+      \strng{namehash}{9b1d2ca63b2f63d788e32bde66ae5ee0}
+      \strng{fullhash}{9b1d2ca63b2f63d788e32bde66ae5ee0}
+      \strng{fullhashraw}{9b1d2ca63b2f63d788e32bde66ae5ee0}
+      \strng{bibnamehash}{9b1d2ca63b2f63d788e32bde66ae5ee0}
+      \strng{authorbibnamehash}{9b1d2ca63b2f63d788e32bde66ae5ee0}
+      \strng{authornamehash}{9b1d2ca63b2f63d788e32bde66ae5ee0}
+      \strng{authorfullhash}{9b1d2ca63b2f63d788e32bde66ae5ee0}
+      \strng{authorfullhashraw}{9b1d2ca63b2f63d788e32bde66ae5ee0}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review Letters}
+      \field{number}{14}
+      \field{title}{Experimental Test of Local Hidden-Variable Theories}
+      \field{volume}{28}
+      \field{year}{1972}
+      \field{pages}{938\bibrangedash 941}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1103/PhysRevLett.28.938
+      \endverb
+    \endentry
+    \entry{nobel2022background}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=c6ba3cb5faa97c90e08d9ea855b1d01e}{%
+           family={{Nobel Committee for Physics}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{c6ba3cb5faa97c90e08d9ea855b1d01e}
+      \strng{fullhash}{c6ba3cb5faa97c90e08d9ea855b1d01e}
+      \strng{fullhashraw}{c6ba3cb5faa97c90e08d9ea855b1d01e}
+      \strng{bibnamehash}{c6ba3cb5faa97c90e08d9ea855b1d01e}
+      \strng{authorbibnamehash}{c6ba3cb5faa97c90e08d9ea855b1d01e}
+      \strng{authornamehash}{c6ba3cb5faa97c90e08d9ea855b1d01e}
+      \strng{authorfullhash}{c6ba3cb5faa97c90e08d9ea855b1d01e}
+      \strng{authorfullhashraw}{c6ba3cb5faa97c90e08d9ea855b1d01e}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{The Royal Swedish Academy of Sciences}
+      \field{month}{10}
+      \field{note}{Accessed 2 December 2026}
+      \field{title}{Scientific Background on the {Nobel} Prize in Physics 2022: ``For experiments with entangled photons, establishing the violation of {Bell} inequalities and pioneering quantum information science''}
+      \field{year}{2022}
+      \verb{urlraw}
+      \verb https://www.nobelprize.org/prizes/physics/2022/advanced-information/
+      \endverb
+      \verb{url}
+      \verb https://www.nobelprize.org/prizes/physics/2022/advanced-information/
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
