@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.18)  4 DEC 2026 13:41
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.4)  4 DEC 2026 21:55
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -658,17 +658,30 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has b
                    \relax 
 l.95 
       [1] [2 <./images/entangled-particles.png>]
-<images/clauser-experiment.png, id=74, 706.64pt x 369.38pt>
+<images/clauser-diagram.png, id=74, 638.385pt x 238.8925pt>
+File: images/clauser-diagram.png Graphic file (type png)
+<use images/clauser-diagram.png>
+Package pdftex.def Info: images/clauser-diagram.png  used on input line 147.
+(pdftex.def)             Requested size: 328.82707pt x 123.05106pt.
+ [3]
+<images/clauser-experiment.png, id=85, 706.64pt x 369.38pt>
 File: images/clauser-experiment.png Graphic file (type png)
 <use images/clauser-experiment.png>
-Package pdftex.def Info: images/clauser-experiment.png  used on input line 144.
+Package pdftex.def Info: images/clauser-experiment.png  used on input line 173.
 (pdftex.def)             Requested size: 328.82707pt x 171.88956pt.
-<images/aspect-schematic.png, id=77, 668.4975pt x 318.18875pt>
+ [4 <./images/clauser-diagram.png>]
+<images/experimental-results.png, id=95, 525.965pt x 337.26pt>
+File: images/experimental-results.png Graphic file (type png)
+<use images/experimental-results.png>
+Package pdftex.def Info: images/experimental-results.png  used on input line 186.
+(pdftex.def)             Requested size: 328.82707pt x 210.85902pt.
+ [5 <./images/clauser-experiment.png>]
+<images/aspect-schematic.png, id=107, 668.4975pt x 318.18875pt>
 File: images/aspect-schematic.png Graphic file (type png)
 <use images/aspect-schematic.png>
-Package pdftex.def Info: images/aspect-schematic.png  used on input line 153.
+Package pdftex.def Info: images/aspect-schematic.png  used on input line 211.
 (pdftex.def)             Requested size: 328.82707pt x 156.51588pt.
- [3 <./images/clauser-experiment.png>] [4 <./images/aspect-schematic.png>] [5{/usr/share/texlive/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}] (./main.aux)
+ [6 <./images/experimental-results.png>] [7 <./images/aspect-schematic.png>] [8{/usr/share/texlive/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}] (./main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
@@ -680,18 +693,18 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 17098 strings out of 467363
- 300535 string characters out of 5419000
- 1153359 words of memory out of 6000000
- 45964 multiletter control sequences out of 15000+600000
+ 17121 strings out of 467363
+ 301143 string characters out of 5419001
+ 1154368 words of memory out of 6000000
+ 45981 multiletter control sequences out of 15000+600000
  674188 words of font info for 106 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 63i,6n,67p,1588b,1389s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 63i,7n,67p,1588b,1391s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/cm-super/sftt1200.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/symbol/usyr.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (6 pages, 239325 bytes).
+Output written on main.pdf (9 pages, 293496 bytes).
 PDF statistics:
- 162 PDF objects out of 1000 (max. 8388607)
- 126 compressed objects within 2 object streams
- 27 named destinations out of 1000 (max. 500000)
- 80 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 192 PDF objects out of 1000 (max. 8388607)
+ 147 compressed objects within 2 object streams
+ 33 named destinations out of 1000 (max. 500000)
+ 90 words of extra memory for PDF output out of 10000 (max. 10000000)
 

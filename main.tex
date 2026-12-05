@@ -46,7 +46,7 @@ to as the EPR paper (Einstein, Podolsky, Rosen), challenged the orthodox view of
 claiming it to be incompatible with the fundamental concept of local realism. The paper opens with a few axioms upon which the 
 authors build a proof that quantum mechanics cannot be a complete theory. First, a complete theory must contain a theoretical component corresponding 
 to each element of reality. However, in quantum mechanics certain physical quantities described by 'non-commuting operators' cannot be simultaneously known. 
-Examples of such pairs include position and momentum, and energy and time. Such pairs are related through Heisenberg's uncertainty principle.
+Position and momentum are an example of one such pair. Such pairs are related through Heisenberg's uncertainty principle.
 Therefore, 'the knowledge of one precludes the knowledge of the other'~\cite{einstein1935}. Upon this premise, the authors construct the following disjunctive syllogism:
 
 \begin{quote}
@@ -58,7 +58,7 @@ If they did, then quantum mechanics would be incomplete, because it would be lac
 construct their paradox. They set up a rather simple thought experiment in which two particles are allowed to interact for a set period of time, becoming entangled, before being 
 sent off to our good friends Bob and Alice. For simplicity's sake, I will lean on Bohm's formulation~\cite{bohm1951} of the thought experiment, it is easier to understand, and it is 
 the form which will later be used in experiment. In Bohm's version of the thought experiment, a pair of spin one-half particles is created in an entangled singlet state, 
-Alice receives her particle and chooses to measure the spin along the z-axis obtaining the result $1/2$. 
+Alice receives her particle and chooses to measure the spin along the z-axis obtaining the result +$1/2$. 
 A characteristic of spin one-half particles created in an entangled singlet state, is that their spins are always perfectly anti-correlated.
 Therefore, if Alice measures S$_z$, the spin along the z-axis, to be +$1/2$,  then it follows that Bob's particle necessarily must have a S$_z$ equal to -$1/2$. 
 Now suppose that Bob chooses to measure his particle along the x-axis, in doing so, he would obtain information about a 2nd physical quantity, 
@@ -109,7 +109,7 @@ $\vec{a} \cdot \vec{b} = \vec{b} \cdot \vec{c} = 1/\sqrt{2}$. In other words, $\
 45-degree angle to $\vec{b}$. With these values in mind, if we evaluate our above equation we obtain:
 
 \begin{equation}
-    (\epsilon + \delta) \geq \frac{\sqrt{2} - 1}{4}
+    \epsilon + \delta \geq \frac{\sqrt{2} - 1}{4}
     \label{eq:bell-inequality-evald}
 \end{equation}
 
@@ -126,7 +126,7 @@ measurements in a quantum mechanical model and a model based upon local hidden v
 \end{quote}
 
 
-So, here we find the flaw in the EPR argument: the assumption of locality. 
+So, here we find the flaw in the EPR argument: the assumption of locality in conjunction with hidden real variables. 
 EPR assumes that events can't have a causal impact upon each other instantaneously at great distances. This is, after all, the foundational principle of 
 Einstein's own theory of special relativity. In the case of the wave function collapse however, this is simply not correct.
 
@@ -135,19 +135,77 @@ Now that the necessary theoretical foundation has been laid, we can move from th
 \subsection{John F. Clauser}
 
 In 1969, John Clauser and colleagues Michael Horne, Abner Shimony, and Richard Holt, often referred to collectively as CHSH,
-published a paper containing an experiment they believed could provide experimental verification of 
-Bell's Theorem ~\cite{clauser1969}. In their experiment, Alice is allowed to measure along the axes $a_1$, $a_2$, and Bob along $b_1$, $b_2$
-Refer to a figure like this: Figure~\ref{fig:freedman-diagram}.
+published a paper containing an experiment they believed would test local hidden variable models
+~\cite{clauser1969}. In their experiment, rather than using a Stern-Gerlach magnet to measure the spin of two entangled electrons,
+they chose to use polarizers oriented along different axes to measure the photons emitted in a J = 0 to 1 to 0 atomic cascade. What that means is 
+that the atom begins and ends with 0 angular momentum, therefore the angular momentum of the photons released must be anti-correlated.
+Alice is allowed to align her polarizer along the axes $a_1$, $a_2$, and Bob along $b_1$, $b_2$ as shown in 
+Figure~\ref{fig:clauser-diagram} below.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/clauser-diagram.png}
+    \caption{The source S produces pairs of entangled photons, sent in opposite directions. Each
+photon encounters a two-channel polarizer whose orientation can be set by the Alice and Bob.
+Emerging signals from each channel are detected by single photon detector D+ and D- and
+coincidences counted by the coincidence unit.~\cite{nobel2022background}}
+    \label{fig:clauser-diagram}
+\end{figure}
+
+The key in understanding this experiment, is that the quantum mechanical expectation value has a $\cos{2\theta}$ dependence on the angle of the orientation of the two
+polarizers. Whereas in a local hidden variable model, there is a linear dependence on the angle between the two polarizers. The CHSH version of Bell's inequality is written as
+
+\begin{equation}
+    S = |E(a_1, b_1) + E(a_1, b_2) + E(a_2, b_1) - E(a_2, b_2)| < 2
+    \label{eq:CSHS-inequality}
+\end{equation}
+
+The above inequality must hold for any realist model. Now, if we take our expectation value for a quantum mechanical model, $E(a_1, b_1) = -a_1 \cdot b_1$, and choose orientations such that
+$a_1 \cdot b_1 = a_2 \cdot b_1 = a_1 \cdot b_2 = -a_2 \cdot b_2 = 1/\sqrt{2}$, we find that Eq ~\ref{eq:CSHS-inequality} becomes $S = 2\sqrt{2}$ and therefore violates the
+inequality, $S < 2$, required for any realist model. This once again proves Bell's original assertion that a local realist model cannot coexist with a quantum mechanical model, but now places it
+within an experimental framework. After publishing the paper, Clauser and a new collaborator, Freedman, got to work on bringing the experiment to life at the University of California, Berkeley (UC Berkeley). 
+They built upon the work of Carl Kocher, who had built experimental equipment as part of his Ph.D. thesis at UC Berkeley in 1967 to study the time correlation between pairs of photons originating
+from a common source~\cite{nobel2022background}. By the time Clauser arrived, Kocher had left, but his experimental setup was still in the lab. Clauser and Freedman determined the polarizers
+used by Kocher were far too inefficient. After two years of working to rebuild Kocher's experiment, and 200 hours of recording data, they were finally ready to test the CHSH inequality.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.7\textwidth]{images/clauser-experiment.png}
-    \caption{Schematic diagram of the apparatus and associated electronics used by Freedman and Clauser~\cite{freedman1972}}
-    \label{fig:freedman-diagram}
+    \caption{Schematic diagram of apparatus and associated electronics. Scalers (not shown) monitored the outputs of the discriminators and coincidence circuits during each 100-sec
+    count period. The contents of the scalers and the experimental configuration were recorded on paper tape and analyzed on an IBM 1620-II computer. ~\cite{freedman1972}}
+    \label{fig:clauser-experiment}
+\end{figure}
+The result of the experiment was definitively in favor of quantum mechanics. In figure~\ref{fig:experimental-results} below, we see a plot of the normalized correlation with respect to the
+polarizer angle $\phi$ (normalized with respect to R$_0$, the correlation when no polarizer is inserted. In such a case we measure 
+the raw coincidence rate, dividing by it cancels source brightness and detector inefficiency). 
+As the caption states, the solid line is not a fit of the data points, it is the correlation predicted by quantum mechanics. As we can see, the data points are not linear with respect to
+$\phi$ as a local hidden variable model would suggest, but instead, they follow the $\cos\phi$ dependency we expect from quantum mechanics.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/experimental-results.png}
+    \caption{The experimentally measured ratio R($\phi$)/R$_0$ as a function of the angle $\phi$ between the
+axes of the polarizers. The solid line is not a fit to the data points but the polarization correlation
+predicted by quantum mechanics. (From Freedman`s PhD thesis, Experimental Test of Local
+Hidden-Variable Theories, Lawrence Berkeley National Laboratory, 1972.)~\cite{freedman1972}}
+    \label{fig:experimental-results}
 \end{figure}
 
+So, the Bell-CHSH inequality was indeed violated by experiment, and the idea of a locally real model of reality was finally put to rest. Or was it?
 \subsection{Alain Aspect}
+This would be the end of our story, however, I left out the final paragraph written into the conclusion of Bell's original paper.
 
+\begin{quote}
+    Of course, the situation is different if the quantum mechanical predictions are of limited validity. Conceivably they might apply only to experiments in which the settings of
+    the instruments are made sufficiently in advance to allow them to reach some mutual rapport by exchange of signals with velocity less than or equal to that of light. In that
+    connection, experiments of the type proposed by Bohm and Aharonov, in which the settings are changed during the flight of the particles, are crucial.
+\end{quote}
+
+The suspicion being, that if the detectors existed in each other's causal light cone, it would be possible for Alice's detector to inform Bob's detector of its orientation.
+If this were the case, a local hidden variable model could still be valid. In order to prove with absolute certainty that local hidden variable models are in no way valid, 
+one would have to design an experiment in which the measurement is not decided until after the particles are created. This presents a significant dilemma, seeing as the particles
+are travelling at the speed of light. In 1976, Aspect proposed the experiment shown below in figure~\ref{fig:aspect-schematic}. In it, acousto-optical devices were attached to separate
+random number generators and used to switch the photons into two different branches on timescales shorter than the available 20 ns it would take the photons to travel the length of the setup.
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.7\textwidth]{images/aspect-schematic.png}
@@ -155,14 +213,22 @@ Refer to a figure like this: Figure~\ref{fig:freedman-diagram}.
     \label{fig:aspect-schematic}
 \end{figure}
 
-Body text goes here.
-
+Once again, the inequality was violated by Aspect's experiment, and local hidden variable models were at long last put to rest, this time definitively.
 \section{Relevance}
 I do not think the significance of these discoveries could possibly be overstated. They present us with a few options in which to view our universe, none of which
 preserve sanity:
-(1) Things are not real (Copenhagen interpretation of Quantum Mechanics).
+(1) Unmeasured quantities have no definite values (Copenhagen interpretation of Quantum Mechanics).
 (2) the universe is "superdetermined", i.e. every measurement chosen by the experimenter was actually predetermined (Superdeterminism)
 (3) We exist in one branch out of an uncountable many belonging to multiverse (many-worlds)
+(4) Nonlocal hidden variables (Bohm).
+At this point, it should be noted that the Copenhagen interpretation does not violate locality as Einstein believed. 
+
+
+I do not think there is a topic more relevant to what we learned throughout Introduction to Modern Physics. It all comes together in the various arguments discussed. Einstein believed fiercely in
+his theory of special relativity. He could not understand how quantum mechanics could be a complete theory without violating local realism. 
+This clash between Einstein's theory of special relativity and its requirement that causality is local, and the quantum mechanical position that 
+certain observables are inherently unknowable simultaneously, is exactly what prompted Einstein, Podolsky, and Rosen to write their original paper, and their paper is what prompted Bell
+and Bell, the experimentalists Clauser and Aspect. It all points back to the uncertainty relationships and the theory of special relativity that we learned in class.
 
 \newpage
 
