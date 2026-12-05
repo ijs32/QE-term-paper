@@ -1,13 +1,13 @@
 # Fdb version 4
-["biber main"] 0 "main.bcf" "main.bbl" "main" 1796442914.44937 -1
-  "main.bcf" 1796442914.34966 109850 ba9f43125871effd4769ccbe2e7817ad "pdflatex"
+["biber main"] 0 "main.bcf" "main.bbl" "main" 1796443599.37835 -1
+  "main.bcf" 1796443599.27646 109850 ba9f43125871effd4769ccbe2e7817ad "pdflatex"
   "references.bib" 1796355616.63675 3341 6ec5c2e90c853de7e4e954eefb5eea72 ""
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1796442912.66893 "/home/ian/Documents/school/QE-term-paper/main.tex" "main.pdf" "main" 1796442914.44988 0
-  "/home/ian/Documents/school/QE-term-paper/main.tex" 1796442912.3554 18941 891e9ad0cb1e0f888e08645ec2bd3dbf ""
+["pdflatex"] 1796443597.57241 "/home/ian/Documents/school/QE-term-paper/main.tex" "main.pdf" "main" 1796443599.37888 0
+  "/home/ian/Documents/school/QE-term-paper/main.tex" 1796443597.31139 18906 8472e9d036c1b4022454dfc9ebbd36e6 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc" 1795478400 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -123,11 +123,11 @@
   "images/clauser-experiment.png" 1796344431.78484 79705 b272e644288deaf9110685d086da33b5 ""
   "images/entangled-particles.png" 1796349204.30741 32354 db7e224a456cd495e30bf94ecee03bf7 ""
   "images/experimental-results.png" 1796438560.12981 40657 61c0111438a24f64e73f9fae753928a8 ""
-  "main.aux" 1796442914.34566 9383 aefa38d387357d8c9b70d431c2847a8d "pdflatex"
+  "main.aux" 1796443599.27246 9383 aefa38d387357d8c9b70d431c2847a8d "pdflatex"
   "main.bbl" 1796438599.23872 12499 5f0acc80172f4b604ad798efebb2cab1 "biber main"
-  "main.out" 1796442914.34766 837 1b09cb2dcd8a4ac873fe912f842ec795 "pdflatex"
-  "main.run.xml" 1796442914.35196 2305 52d3a306210725300226f58fd1189a9c "pdflatex"
-  "main.tex" 1796442912.3554 18941 891e9ad0cb1e0f888e08645ec2bd3dbf ""
+  "main.out" 1796443599.27446 837 1b09cb2dcd8a4ac873fe912f842ec795 "pdflatex"
+  "main.run.xml" 1796443599.27872 2305 52d3a306210725300226f58fd1189a9c "pdflatex"
+  "main.tex" 1796443597.31139 18906 8472e9d036c1b4022454dfc9ebbd36e6 ""
   (generated)
   "main.aux"
   "main.bcf"
